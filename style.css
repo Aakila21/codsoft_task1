@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background: #fff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #fff;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo span {
+  color: crimson;
+}
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+#HOME {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background: linear-gradient(to right, #771736, #1a0610);
+  color: #fff;
+  padding: 60px 40px;
+}
+.home-text h1 span {
+  color: #ff5570;
+}
+.ABOUTME {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+.home-img img {
+  max-width: 400px;
+  border-radius: 5px;
+}
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 40px;
+  background: #fff;
+}
+.about-text {
+  max-width: 50%;
+}
+.about-text h2 span {
+  color: crimson;
+}
+.about-text ul {
+  margin-top: 10px;
+  list-style: square inside;
+}
+.about-img img {
+  max-width: 300px;
+}
+.resume-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #4a004e;  /* matches your maroon bg */
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.resume-button:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+#SKILL {
+  background: #1e0b24;
+  color: #fff;
+  padding: 60px 40px;
+}
+#SKILL h2 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+.exp-boxes {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+.exp-box {
+  background: #2a1435;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+#ACADEMIC-PERFORMANCE {
+  max-width: 700px;
+  margin: 20px auto; /* centers the section */
+  padding: 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#ACADEMIC-PERFORMANCE table {
+  width: 150%;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#ACADEMIC-PERFORMANCE th,
+#ACADEMIC-PERFORMANCE td {
+  border: 3px solid #ddd;
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 16px;
+}
+
+#ACADEMIC-PERFORMANCE thead {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: bold;
+}
+
+#ACADEMIC-PERFORMANCE tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+#ACADEMIC-PERFORMANCE tbody tr:hover {
+  background-color: #f5f5f5;
+  transition: background-color 0.3s ease;
+}
+
+#internship-visit {
+  display: flex;
+  justify-content: center;
+  margin: 60px 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#internship-visit .container {
+  width: 85%;
+  max-width: 1000px;
+  background-color: #ffffffde;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+#internship-visit h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333333;
+}
+
+#internship-visit h3 {
+  font-size: 22px;
+  margin-top: 25px;
+  color: #444444;
+}
+
+#internship-visit p {
+  font-weight: bold;
+  color: #555555;
+  margin-bottom: 10px;
+}
+
+#internship-visit ul {
+  padding-left: 20px;
+  color: #666666;
+}
+
+#internship-visit ul li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+
+#project-section {
+  width: 100%;
+  background: url('PROJECT.JPEG.jpeg') no-repeat center center/cover;
+  padding: 60px 20px;
+  color: white;
+}
+
+.project-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.5);  /* Transparent black overlay */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.project-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.project-container p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+#contact {
+  background-color: #f2f2f2;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #444;
+}
+
+.contact-grid a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.contact-grid a:hover {
+  text-decoration: underline;
+}
